@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>مكتبة زكريا</title>
+  <style>
+    /* CSS أساسي */
+    body {
+      background-color: #e61e1e;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: #333;
+    }
+    header {
+      background-color: #919196;
+      color: white;
+      padding: 20px;
+    }
+    h1 {
+      margin: 0;
+    }
+    .contact {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    .books {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .book {
+      background-color: white;
+      width: 200px;
+      margin: 10px;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+    button {
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>مكتبة زكريا ابن عياش لديكم لاخوف عليكم📚</h1>
+  <div class="contact">📞 0935734533</div>
+</header>
+
+<div class="books">
+  <div class="book">
+    <h3>كتاب 1</h3>
+    <p>وصف قصير للكتاب</p>
+    <button onclick="alert('شكراً لإهتمامك!')">اطلب الآن</button>
+  </div>
+  <div class="book">
+    <h3>كتاب 2</h3>
+    <p>وصف قصير للكتاب</p>
+    <button onclick="alert('شكراً لإهتمامك!')">اطلب الآن</button>
+  </div>
+  <div class="book">
+    <h3>كتاب 3</h3>
+    <p>وصف قصير للكتاب</p>
+    <button onclick="alert('شكراً لإهتمامك!')">اطلب الآن</button>
+  </div>
+</div>
+
+</body>
+</html>
+<button onclick="orderBook('كتاب 1')">اطلب الآن</button>
+
+<script>
+function orderBook(bookName) {
+  alert("شكراً لإهتمامك! لقد اخترت " + bookName);
+}
+</script>
+<form onsubmit="submitForm(event)">
+  <label>اسمك:</label>
+  <input type="text" id="name" required><br>
+  <label>رسالتك:</label>
+  <textarea id="message" required></textarea><br>
+  <button type="submit">إرسال</button>
+</form>
+
+<script>
+function submitForm(e) {
+  e.preventDefault(); // يمنع الصفحة من إعادة التحميل
+  let name = document.getElementById("name").value;
+  let message = document.getElementById("message").value;
+  alert("شكراً " + name + "! رسالتك وصلت:\n" + message);
+}
+</script>
+<div class="book">
+  <h3>كتاب 1</h3>
+  <p>وصف قصير للكتاب</p>
+  <button onclick="orderBook('كتاب 1')">اطلب الآن</button>
+  <a href="https://wa.me/963935734533?text=أريد%20طلب%20كتاب%201" target="_blank">
+    <button>WhatsApp طلب</but
+        ابن عياش لديكم لاخوف عليكم
